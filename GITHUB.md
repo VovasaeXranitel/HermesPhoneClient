@@ -1,6 +1,6 @@
 # GitHub Setup
 
-This repository is intended to be private.
+This repository is public. Do not publish secrets or machine-specific credentials.
 
 ## Repository
 
@@ -12,7 +12,7 @@ HermesPhoneClient
 
 Recommended settings:
 
-- Visibility: private
+- Visibility: public
 - Default branch: `main`
 - Issues: enabled
 - Wikis: disabled unless needed
