@@ -1,6 +1,6 @@
 # Hermes Phone Client
 
-Private Android phone client for Hermes Agent.
+Android phone client for Hermes Agent.
 
 Hermes Phone Client turns a phone into a remote command center for a desktop
 Hermes installation: chat, sessions, quick PC actions, clipboard, monitoring,
