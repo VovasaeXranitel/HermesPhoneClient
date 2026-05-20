@@ -1,8 +1,8 @@
 # Security
 
-## Private Repository Policy
+## Repository Policy
 
-This repository is private because it contains client code and operational scripts for a personal Hermes setup.
+This repository is public. Keep all credentials and machine-specific secrets out of Git.
 
 ## Secrets
 
